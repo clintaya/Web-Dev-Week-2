@@ -18,7 +18,7 @@
                 <ol type="i">
                     <li>Toyota
                         <ol type="a">
-                            <li>Corrola</li>
+                            <li>Corolla</li>
                             <li>Camry</li>
                             <li>Prius</li>
                         </ol>
@@ -40,12 +40,61 @@
         <img src="https://images.pexels.com/photos/14284976/pexels-photo-14284976.jpeg" alt="Autumn Forest" width="400" height="400">
         <h3>Audio</h3>
         <audio controls>
-            <source src="" type="">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
             Your browser does not support audio playback
         </audio>
         <h3>Video</h3>
         <video width="640" height="360" controls>
             <source src="https://videos.pexels.com/video-files/33277900/14175255_1440_2560_30fps.mp4" type="video/mp4">
         </video>
+        <h2>Tables</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Country</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Jane Doe</td>
+                    <td>Female</td>
+                    <td>U.A.E</td>
+                </tr>
+                <tr>
+                    <td>John Doe</td>
+                    <td>Male</td>
+                    <td>Russia</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>Form</h2>
+        <form action="...location" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" >
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="Male" name="gender" value="Male"> Male
+            <input type="radio" id="Female" name="gender" value="Female"> Female
+            <br><br>
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option value="USA">USA</option>
+                <option value="UAE">UAE</option>
+                <option value="Russia">Russia</option>
+            </select>
+            <br><br>
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+            <br><br>
+            <input type="submit" value="Submit">
+        </form>
     </body>
 </html>
